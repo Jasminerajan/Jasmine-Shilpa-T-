@@ -1,0 +1,49 @@
+print("1.Vector /n2.Dot Product /n3.Matrix & Shape /n4.Matrix vector Multiplication /n5.Organisation /n6.Normalization /n7.Linear Algebra /n8.Cosine Similarity /nMini dense layer")
+choice=input("Enter your Choice ")
+if choice == "1":
+  n=int(input("Enter no of elements:"))
+  v1=[]
+  v2=[]
+  result=[]
+  print("Enter elements for vector 1: ")
+  for i in range(n):
+    val=int(input())
+    v1.append(val)
+  print("Enter elements for vector 2: ")
+  for i in range(n):
+    val=int(input())
+    v2.append(val)
+    result.append(v1[i]+v2[i])
+  print("Vector Addition:", result)
+elif choice == "2":
+  n=int(input("Enter no of elements:"))
+  v1=[]
+  v2=[]
+  result=[]
+  print("Enter elements for vector 1: ")
+  for i in range(n):
+    val=int(input())
+    v1.append(val)
+  print("Enter elements for vector 2: ")
+  for i in range(n):
+    val=int(input())
+    v2.append(val)
+    result.append(v1[i]*v2[i])
+  print("Vector Addition:", result)
+elif choice== "3":
+    r = int(input("Enter number of rows: "))
+    c = int(input("Enter number of columns: "))
+    matrix = []
+print("Enter matrix elements:")
+for i in range(r):
+    row = []
+    for j in range(c):
+        val = int(input())
+        row.append(val)
+    matrix.append(row)
+rows = len(matrix)
+cols = len(matrix[0])
+print("Matrix:", matrix)
+print("Shape:", rows, "x", cols)
+if choice== "4":
+  print("")
